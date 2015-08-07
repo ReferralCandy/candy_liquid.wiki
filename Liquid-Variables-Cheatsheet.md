@@ -282,6 +282,8 @@ Information about the Friend Offer
 * `{{ offer.description }}` - Friend Offer description
 * `{{ offer.code }}` - the Friend Offer coupon code
 * `{{ offer.expiry_date }}` - Expiry date of the Friend Offer
+* `{{ offer.type }}` - Type of offer
+  * Valid values - `'coupon'`, `'custom'`, `'none'`
 
 ### offer_setup
 
@@ -327,6 +329,9 @@ A Referral Reward earned by an advocate.
 * `{{ reward.coupon_code }}` - The reward coupon code
 * `{{ reward.type }}` - The type of reward
   * Valid values - `'coupon'`, `'cash'`, `'custom'`
+* `{{ reward.date_earned }}` - The timestamp when reward is earned
+* `{{ reward.date_shipped }}` - The timestamp when reward is sent out to advocate
+* `{{ reward.date_delivered }}` - The timestamp when reward is received/claimed by advocate
 
 ### reward_setup
 
