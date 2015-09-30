@@ -21,7 +21,7 @@ In addition, ReferralCandy provides a few additional filters and tags for your u
 | Filter | Description | Example  |
 | --- |---| ---|
 | candy_image_url | Returns the URL of ReferralCandy-hosted images | {{ 'icons/censored.png' &#124; candy_image_url }} |
-| t |Returns the translated string stored in "locales" folder based on the specified translation key |
+| t | Returns the translated string stored in "locales" folder based on the specified translation key |
 {{ "page.access_page.registration_form_header" &#124; t }} |
 
 
