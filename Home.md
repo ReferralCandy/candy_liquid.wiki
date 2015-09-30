@@ -20,7 +20,7 @@ In addition, ReferralCandy provides a few additional filters and tags for your u
 
 | Filter | Description | Example  |
 | --- |---| ---|
-| candy_image_url | Returns the URL of ReferralCandy-hosted images | {{ 'icons/censored.png' | candy_image_url }} |
+| candy_image_url | Returns the URL of ReferralCandy-hosted images | {{ 'icons/censored.png' &#124; candy_image_url }} |
 
 
 t
