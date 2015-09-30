@@ -19,7 +19,7 @@ You can use all standard filters and standard tags listed in the Liquid for Desi
 In addition, ReferralCandy provides a few additional filters and tags for your use:
 
 | Filter          | Description                                    | Example  |
-| --------------- |:----------------------------------------------:| --------:|
+| --------------- |----------------------------------------------| --------|
 | candy_image_url | Returns the URL of ReferralCandy-hosted images | {{ 'icons/censored.png' | candy_image_url }} |
 
 
