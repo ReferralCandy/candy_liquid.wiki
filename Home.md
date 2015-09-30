@@ -21,18 +21,15 @@ In addition, ReferralCandy provides a few additional filters and tags for your u
 | Filter | Description | Example  |
 | --- |---| ---|
 | candy_image_url | Returns the URL of ReferralCandy-hosted images | {{ 'icons/censored.png' &#124; candy_image_url }} |
-| t | Returns the translated string stored in "locales" folder based on the specified translation key |
-{{ "page.access_page.registration_form_header" &#124; t }} |
+| t | Returns the translated string stored in "locales" folder based on the specified translation key | {{ "page.access_page.registration_form_header" &#124; t }} |
 
 
-Tag
-Description
-Example
-form
-Returns the <form> html tag, see the specific page for details about the form tag usage within the page.
+| Tag | Description |Example
+| --- | --- | --- |
+|form | Returns the <form> html tag, see the specific page for details about the form tag usage within the page. |
 {% form 'registration_form' %}
   ...
-{% endform %}
+{% endform %}|
 
 
 
